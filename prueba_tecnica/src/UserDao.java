@@ -75,7 +75,7 @@ public class UserDao {
             try (Connection con = Conexion.getConnection();
                  PreparedStatement psCheck = con.prepareStatement(check)) {
 
-                // 🔵 VERIFICAR SI EXISTE (404)
+                
                 psCheck.setInt(1, user.getId());
                 ResultSet rs = psCheck.executeQuery();
 
